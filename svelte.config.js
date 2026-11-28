@@ -12,8 +12,19 @@ const config = {
             precompress: false,
             strict: true
         }),
-        output: {
-            bundleStrategy: 'inline'
+        csp: {
+            mode: 'hash',
+            directives: {
+                'default-src': ['self'],
+                'script-src': ['self'],
+                'style-src': ['self', 'unsafe-inline'],
+                'img-src': ['self', 'data:'],
+                'font-src': ['self'],
+                'connect-src': ['self', 'https://api.web3forms.com'],
+                'form-action': ['self', 'https://api.web3forms.com'],
+                'frame-ancestors': ['none'],
+                'base-uri': ['self']
+            }
         }
     }
 };
