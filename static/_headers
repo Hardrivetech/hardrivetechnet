@@ -24,6 +24,10 @@
 
 /*.html
   Cache-Control: public, max-age=0, must-revalidate
+  X-Frame-Options: DENY
+  Content-Security-Policy: frame-ancestors 'none'
 
 /
   Cache-Control: public, max-age=0, must-revalidate
+  X-Frame-Options: DENY
+  Content-Security-Policy: frame-ancestors 'none'
