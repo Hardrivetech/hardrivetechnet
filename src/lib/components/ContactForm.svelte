@@ -1,6 +1,6 @@
 <script lang="ts">
-        //import { env } from '$env/dynamic/public';
-        const PUBLIC_WEB3FORMS_ACCESS_KEY = '0d0bfbd7-72ec-4679-ae4c-735c589e7244'
+        import { env } from '$env/dynamic/public';
+        const PUBLIC_WEB3FORMS_ACCESS_KEY = env.PUBLIC_WEB3FORMS_ACCESS_KEY;
         type FormStatus = 'idle' | 'submitting' | 'success' | 'error';
 
         let name = $state('');
